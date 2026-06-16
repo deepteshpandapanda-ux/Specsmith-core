@@ -1,0 +1,23 @@
+# Carovox AI Automator: Prompt Engineering Pipeline
+
+An automated backend pipeline built in TypeScript that acts as an AI Software Architect and Content Strategist. It takes raw, unformatted vehicle review notes and automatically parses them into structured markdown documentation and social media outlines.
+
+## 🚀 How It Works
+The system utilizes a structured system prompt pipeline to transform messy inputs into organized outputs following a direct data flow:
+
+[Raw Input Notes] ──> [AI Processing Engine] ──> [Auto-Generated Markdown Artifacts]
+
+## 🛠️ Tech Stack & Concepts
+- *Language:* TypeScript / Node.js
+- *Prompt Engineering:* Role-based system prompting, clear context setting, and multi-artifact output constraints using template literals.
+
+## 📖 Live Portfolio Example: Carovox Shootout
+To demonstrate the tool's flexibility, the pipeline is configured to automate content creation and task planning for automotive media workflows.
+
+### 1. Messy Input Text Provided:
+"Tata Punch vs Hyundai Exter shootout. Punch feels like a proper micro-SUV, high seating, great ground clearance, but the 3-cylinder engine gets noisy when you push it. Exter feels way more premium inside, tech is amazing with that dual dashcam, and the 4-cylinder engine is super smooth for city traffic. Punch wins on bad roads, Exter wins on features and city driving."
+
+### 2. Automated Outputs Generated:
+- specification-summary.md: High-level feature-by-feature vehicle comparison.
+- user-stories.md: User-focused feature breakdowns.
+- jira-tickets.md: Production-ready tasks tailored for content planning (Hooks, Video Verdicts, and Hashtags).
